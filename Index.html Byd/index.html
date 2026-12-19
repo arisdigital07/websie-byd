@@ -790,7 +790,7 @@
     {
       "id": "running",
       "label": "Teks Berjalan / Running Info",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "hero",
@@ -1185,13 +1185,13 @@
   "texts": {
     "slide_section_title": ""
   },
-  "updatedAt": 1797703484665
+  "updatedAt": 1797703599719
 }</script>
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed top-20 right-4 z-[120] max-w-sm rounded-2xl bg-byd-dark text-white px-5 py-3.5 text-sm font-medium shadow-2xl border border-byd-accent/40 flex items-center gap-3 hidden">
     <i id="toast-icon" class="fa-solid fa-circle-check text-byd-cyan text-lg"></i>
-    <span id="toast-msg">Tab 7 Export &amp; Import berhasil dibuka</span>
+    <span id="toast-msg">Kode JSON siap disalin</span>
   </div>
 
   <!-- STICKY TOP HEADER + MENU NAVIGASI + DARK/LIGHT MODE -->
@@ -1201,8 +1201,8 @@
       <div id="dealer-logo-trigger" class="flex items-center gap-2 sm:gap-3 cursor-pointer select-none group min-w-0 flex-1 md:flex-initial" title="Klik 2x cepat untuk membuka Mode Admin">
         <div id="header-logo-container" class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-byd-primary to-byd-accent flex items-center justify-center text-white font-black tracking-tighter text-sm sm:text-base shadow-md overflow-hidden shrink-0">BYD</div>
         <div class="leading-tight min-w-0">
-          <div id="header-dealer-name" data-editable="header_dealer_name" class="font-extrabold text-xs sm:text-base text-byd-dark dark:text-white group-hover:text-byd-primary dark:group-hover:text-byd-cyan transition-colors truncate">BYD Jakarta Pusat</div>
-          <div data-editable="header_tagline" class="text-[10px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 truncate">
+          <div id="header-dealer-name" data-editable="header_dealer_name" class="font-extrabold text-xs sm:text-base text-byd-dark dark:text-white group-hover:text-byd-primary dark:group-hover:text-byd-cyan transition-colors truncate" contenteditable="false">BYD Jakarta Pusat</div>
+          <div data-editable="header_tagline" class="text-[10px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 truncate" contenteditable="false">
             Build Your Dreams • Full Electric
           </div>
         </div>
@@ -1320,7 +1320,7 @@
     <!-- 14. FORM BOOKING TEST DRIVE & KONSULTASI -->
     
 
-  <section id="sec-running" data-section-id="running" class="bg-byd-dark text-white py-2.5 border-b border-byd-accent/30">
+  <section id="sec-running" data-section-id="running" class="bg-byd-dark text-white py-2.5 border-b border-byd-accent/30 hidden">
       <div class="ticker-wrap">
         <div class="ticker-move text-xs sm:text-sm font-semibold tracking-wide">
           <span id="running-text-1" class="px-8 text-byd-cyan">PROMO SPESIAL BYD BULAN INI: Gratis Home Wall Charger 7kW + Instalasi Standar • DP Ringan Mulai 20% • Bunga Kompetitif • Test Drive Gratis ke Rumah &amp; Kantor Anda!</span>
@@ -1331,13 +1331,13 @@
       <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 80% 20%, #00C2FF 0%, transparent 45%), radial-gradient(circle at 15% 85%, #0066CC 0%, transparent 45%);"></div>
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 space-y-6">
-          <span data-editable="hero_badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-byd-cyan text-xs font-bold uppercase tracking-wider">
+          <span data-editable="hero_badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-byd-cyan text-xs font-bold uppercase tracking-wider" contenteditable="false">
             <i class="fa-solid fa-bolt"></i> Dealer Resmi BYD Indonesia
           </span>
-          <h1 data-editable="hero_title" class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight">
+          <h1 data-editable="hero_title" class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight" contenteditable="false">
             Masa Depan Berkendara Listrik Dimulai Hari Ini
           </h1>
-          <p data-editable="hero_subtitle" class="text-sm sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+          <p data-editable="hero_subtitle" class="text-sm sm:text-lg text-slate-200 max-w-2xl leading-relaxed" contenteditable="false">
             Miliki lineup terbaru BYD Indonesia dengan teknologi Blade Battery teraman di dunia, bebas ganjil-genap, dan promo resmi termasuk Home Wall Charger.
           </p>
           <div class="flex flex-wrap gap-3 pt-1">
@@ -1351,16 +1351,16 @@
           <!-- 3 Kolom Info Keunggulan (data-editable) -->
           <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 max-w-xl">
             <div class="p-3 sm:p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
-              <div data-editable="hero_stat_1_v" class="text-lg sm:text-2xl font-black text-byd-cyan">100%</div>
-              <div data-editable="hero_stat_1_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5">Resmi BYD</div>
+              <div data-editable="hero_stat_1_v" class="text-lg sm:text-2xl font-black text-byd-cyan" contenteditable="false">100%</div>
+              <div data-editable="hero_stat_1_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5" contenteditable="false">Resmi BYD</div>
             </div>
             <div class="p-3 sm:p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
-              <div data-editable="hero_stat_2_v" class="text-lg sm:text-2xl font-black text-byd-cyan">8 Thn</div>
-              <div data-editable="hero_stat_2_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5">Garansi Baterai</div>
+              <div data-editable="hero_stat_2_v" class="text-lg sm:text-2xl font-black text-byd-cyan" contenteditable="false">8 Thn</div>
+              <div data-editable="hero_stat_2_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5" contenteditable="false">Garansi Baterai</div>
             </div>
             <div class="p-3 sm:p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
-              <div data-editable="hero_stat_3_v" class="text-lg sm:text-2xl font-black text-byd-cyan">Gratis</div>
-              <div data-editable="hero_stat_3_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5">Home Service</div>
+              <div data-editable="hero_stat_3_v" class="text-lg sm:text-2xl font-black text-byd-cyan" contenteditable="false">Gratis</div>
+              <div data-editable="hero_stat_3_l" class="text-[11px] sm:text-xs text-slate-200 mt-0.5" contenteditable="false">Home Service</div>
             </div>
           </div>
         </div>
@@ -1383,7 +1383,7 @@
         <div class="flex items-end justify-between gap-4 mb-6">
           <div>
             <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Highlight &amp; Promo</span>
-            <h2 data-editable="slide_section_title" class="text-2xl sm:text-3xl font-black text-byd-dark dark:text-white mt-1"></h2>
+            <h2 data-editable="slide_section_title" class="text-2xl sm:text-3xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false"></h2>
           </div>
           <div class="flex gap-2">
             <button onclick="manualSlide(-1)" class="w-10 h-10 rounded-full border border-slate-300 dark:border-slate-600 dark:text-slate-200 hover:bg-byd-primary hover:text-white hover:border-byd-primary transition flex items-center justify-center"><i class="fa-solid fa-chevron-left"></i></button>
@@ -1457,8 +1457,8 @@
     </section><section id="sec-video" data-section-id="video" class="py-12 sm:py-16 bg-byd-surface dark:bg-byd-slateDark transition-colors">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Video Review &amp; Teknologi</span>
-        <h2 data-editable="video_section_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1 mb-3">Kenali Lebih Dekat Teknologi Blade Battery</h2>
-        <p data-editable="video_section_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8">Saksikan keamanan, kenyamanan, dan performa nyata kendaraan listrik BYD melalui video resmi berikut.</p>
+        <h2 data-editable="video_section_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1 mb-3" contenteditable="false">Kenali Lebih Dekat Teknologi Blade Battery</h2>
+        <p data-editable="video_section_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8" contenteditable="false">Saksikan keamanan, kenyamanan, dan performa nyata kendaraan listrik BYD melalui video resmi berikut.</p>
         <div class="relative w-full aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 bg-byd-dark">
           <iframe id="youtube-iframe" class="w-full h-full" src="https://www.youtube.com/embed/kqMZKsxqb7I" title="Video Resmi BYD Indonesia" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
         </div>
@@ -1467,28 +1467,28 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Mengapa BYD Resmi</span>
-          <h2 data-editable="adv_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">Keuntungan Membeli di Dealer Resmi</h2>
+          <h2 data-editable="adv_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Keuntungan Membeli di Dealer Resmi</h2>
         </div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="p-6 rounded-3xl bg-byd-surface dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all">
             <div class="w-12 h-12 rounded-2xl bg-byd-primary text-white flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-shield-halved"></i></div>
-            <h3 data-editable="adv_1_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2">Garansi Baterai 8 Tahun</h3>
-            <p data-editable="adv_1_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Perlindungan resmi Blade Battery hingga 8 tahun / 160.000 km serta garansi kendaraan 6 tahun / 150.000 km.</p>
+            <h3 data-editable="adv_1_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2" contenteditable="false">Garansi Baterai 8 Tahun</h3>
+            <p data-editable="adv_1_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" contenteditable="false">Perlindungan resmi Blade Battery hingga 8 tahun / 160.000 km serta garansi kendaraan 6 tahun / 150.000 km.</p>
           </div>
           <div class="p-6 rounded-3xl bg-byd-surface dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all">
             <div class="w-12 h-12 rounded-2xl bg-byd-primary text-white flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-plug-circle-bolt"></i></div>
-            <h3 data-editable="adv_2_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2">Gratis Wall Charger</h3>
-            <p data-editable="adv_2_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Paket pembelian termasuk Home Wall Charger 7kW dan bantuan koordinasi instalasi resmi di rumah Anda.</p>
+            <h3 data-editable="adv_2_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2" contenteditable="false">Gratis Wall Charger</h3>
+            <p data-editable="adv_2_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" contenteditable="false">Paket pembelian termasuk Home Wall Charger 7kW dan bantuan koordinasi instalasi resmi di rumah Anda.</p>
           </div>
           <div class="p-6 rounded-3xl bg-byd-surface dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all">
             <div class="w-12 h-12 rounded-2xl bg-byd-primary text-white flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-house-laptop"></i></div>
-            <h3 data-editable="adv_3_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2">Test Drive ke Rumah</h3>
-            <p data-editable="adv_3_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Tidak sempat ke showroom? Tim konsultan kami siap membawa unit test drive BYD ke rumah atau kantor Anda.</p>
+            <h3 data-editable="adv_3_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2" contenteditable="false">Test Drive ke Rumah</h3>
+            <p data-editable="adv_3_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" contenteditable="false">Tidak sempat ke showroom? Tim konsultan kami siap membawa unit test drive BYD ke rumah atau kantor Anda.</p>
           </div>
           <div class="p-6 rounded-3xl bg-byd-surface dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all">
             <div class="w-12 h-12 rounded-2xl bg-byd-primary text-white flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-file-invoice-dollar"></i></div>
-            <h3 data-editable="adv_4_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2">Kredit Fleksibel &amp; Cepat</h3>
-            <p data-editable="adv_4_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Didukung leasing resmi terkemuka dengan pilihan DP ringan, bunga kompetitif, dan persetujuan cepat.</p>
+            <h3 data-editable="adv_4_title" class="font-bold text-lg text-byd-dark dark:text-white mb-2" contenteditable="false">Kredit Fleksibel &amp; Cepat</h3>
+            <p data-editable="adv_4_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" contenteditable="false">Didukung leasing resmi terkemuka dengan pilihan DP ringan, bunga kompetitif, dan persetujuan cepat.</p>
           </div>
         </div>
       </div>
@@ -1497,8 +1497,8 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
           <div>
             <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Lineup Resmi Indonesia</span>
-            <h2 data-editable="katalog_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">Katalog Mobil Listrik BYD</h2>
-            <p data-editable="katalog_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1">Harga OTR estimasi Jakarta. Klik unit untuk melihat detail spesifikasi &amp; pilihan warna.</p>
+            <h2 data-editable="katalog_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Katalog Mobil Listrik BYD</h2>
+            <p data-editable="katalog_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1" contenteditable="false">Harga OTR estimasi Jakarta. Klik unit untuk melihat detail spesifikasi &amp; pilihan warna.</p>
           </div>
           <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
             <div class="relative flex-1 sm:w-64">
@@ -1680,8 +1680,8 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-8 space-y-4">
           <span class="inline-block px-3 py-1 rounded-full bg-byd-cyan/20 text-byd-cyan text-xs font-bold uppercase tracking-wider">Penawaran Terbatas</span>
-          <h2 id="promo-title-el" data-editable="promo_title" class="text-2xl sm:text-4xl font-black leading-tight">Promo Spesial Pembelian BYD Bulan Ini</h2>
-          <p id="promo-desc-el" data-editable="promo_desc" class="text-slate-200 text-sm sm:text-base max-w-2xl">Dapatkan penawaran terbaik untuk pemesanan SPK bulan ini: Gratis Home Wall Charger 7kW, Portable Charger, Kaca Film Premium, Karpet Resmi, serta skema DP ringan mulai 20%.</p>
+          <h2 id="promo-title-el" data-editable="promo_title" class="text-2xl sm:text-4xl font-black leading-tight" contenteditable="false">Promo Spesial Pembelian BYD Bulan Ini</h2>
+          <p id="promo-desc-el" data-editable="promo_desc" class="text-slate-200 text-sm sm:text-base max-w-2xl" contenteditable="false">Dapatkan penawaran terbaik untuk pemesanan SPK bulan ini: Gratis Home Wall Charger 7kW, Portable Charger, Kaca Film Premium, Karpet Resmi, serta skema DP ringan mulai 20%.</p>
         </div>
         <div class="lg:col-span-4 flex lg:justify-end">
           <a id="promo-wa-cta" href="https://wa.me/6287885393292?text=Halo%20Theo%2C%20saya%20tertarik%20dengan%20promo%20mobil%20listrik%20BYD%20di%20BYD%20Jakarta%20Pusat." target="_blank" class="w-full sm:w-auto text-center px-8 py-4 rounded-2xl bg-byd-primary hover:bg-byd-primaryDark border border-white/20 text-white font-extrabold text-sm sm:text-base shadow-2xl transition flex items-center justify-center gap-2">
@@ -1693,8 +1693,8 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Kalkulator Kredit EV</span>
-          <h2 data-editable="sim_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">Simulasi Kredit BYD Resmi</h2>
-          <p data-editable="sim_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1">Hitung estimasi TDP dan angsuran bulanan Anda dengan mudah.</p>
+          <h2 data-editable="sim_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Simulasi Kredit BYD Resmi</h2>
+          <p data-editable="sim_sub" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mt-1" contenteditable="false">Hitung estimasi TDP dan angsuran bulanan Anda dengan mudah.</p>
         </div>
         <div class="grid lg:grid-cols-12 gap-8 items-start">
           <div class="lg:col-span-7 bg-byd-surface dark:bg-slate-900 p-6 sm:p-8 rounded-3xl border border-slate-200 dark:border-slate-700 space-y-5">
@@ -1766,28 +1766,28 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Alur Pemesanan</span>
-          <h2 data-editable="steps_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">4 Langkah Mudah Memiliki BYD</h2>
+          <h2 data-editable="steps_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">4 Langkah Mudah Memiliki BYD</h2>
         </div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-700 shadow-sm">
             <div class="text-3xl font-black text-byd-primary/30 dark:text-byd-cyan/40 mb-3">01</div>
-            <h3 data-editable="step_1_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1">Konsultasi &amp; Pilih Unit</h3>
-            <p data-editable="step_1_d" class="text-sm text-slate-600 dark:text-slate-300">Pilih tipe dan warna BYD sesuai kebutuhan harian serta jadwal test drive gratis.</p>
+            <h3 data-editable="step_1_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1" contenteditable="false">Konsultasi &amp; Pilih Unit</h3>
+            <p data-editable="step_1_d" class="text-sm text-slate-600 dark:text-slate-300" contenteditable="false">Pilih tipe dan warna BYD sesuai kebutuhan harian serta jadwal test drive gratis.</p>
           </div>
           <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-700 shadow-sm">
             <div class="text-3xl font-black text-byd-primary/30 dark:text-byd-cyan/40 mb-3">02</div>
-            <h3 data-editable="step_2_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1">Booking Fee &amp; SPK</h3>
-            <p data-editable="step_2_d" class="text-sm text-slate-600 dark:text-slate-300">Amankan promo dan kuota unit melalui pembayaran resmi ke rekening dealer.</p>
+            <h3 data-editable="step_2_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1" contenteditable="false">Booking Fee &amp; SPK</h3>
+            <p data-editable="step_2_d" class="text-sm text-slate-600 dark:text-slate-300" contenteditable="false">Amankan promo dan kuota unit melalui pembayaran resmi ke rekening dealer.</p>
           </div>
           <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-700 shadow-sm">
             <div class="text-3xl font-black text-byd-primary/30 dark:text-byd-cyan/40 mb-3">03</div>
-            <h3 data-editable="step_3_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1">Proses Leasing / Tunai</h3>
-            <p data-editable="step_3_d" class="text-sm text-slate-600 dark:text-slate-300">Tim kami mendampingi proses survei kredit cepat atau pelunasan tunai transparan.</p>
+            <h3 data-editable="step_3_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1" contenteditable="false">Proses Leasing / Tunai</h3>
+            <p data-editable="step_3_d" class="text-sm text-slate-600 dark:text-slate-300" contenteditable="false">Tim kami mendampingi proses survei kredit cepat atau pelunasan tunai transparan.</p>
           </div>
           <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-700 shadow-sm">
             <div class="text-3xl font-black text-byd-primary/30 dark:text-byd-cyan/40 mb-3">04</div>
-            <h3 data-editable="step_4_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1">Serah Terima &amp; Charger</h3>
-            <p data-editable="step_4_d" class="text-sm text-slate-600 dark:text-slate-300">Unit dikirim ke rumah Anda lengkap dengan jadwal instalasi Home Wall Charger.</p>
+            <h3 data-editable="step_4_t" class="font-bold text-byd-dark dark:text-white text-lg mb-1" contenteditable="false">Serah Terima &amp; Charger</h3>
+            <p data-editable="step_4_d" class="text-sm text-slate-600 dark:text-slate-300" contenteditable="false">Unit dikirim ke rumah Anda lengkap dengan jadwal instalasi Home Wall Charger.</p>
           </div>
         </div>
       </div>
@@ -1795,58 +1795,58 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Kata Pelanggan Kami</span>
-          <h2 data-editable="testi_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">Testimoni Pemilik BYD</h2>
+          <h2 data-editable="testi_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Testimoni Pemilik BYD</h2>
         </div>
         <div id="testimoni-viewport" class="infinite-viewport">
-          <div id="testimoni-track" class="infinite-track gap-5" data-cloned="true" data-orig-count="4" style="transition: none; transform: translateX(0px);">
+          <div id="testimoni-track" class="infinite-track gap-5" data-cloned="true" data-orig-count="4" style="transition: transform 0.6s ease-in-out; transform: translateX(-1183.41px);">
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_1_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"BYD M6 sangat nyaman buat keluarga besar. Pengisian di rumah pakai Wall Charger bikin biaya bulanan jauh lebih hemat dibanding mobil bensin."</p>
-              <div data-editable="testi_1_a" class="font-bold text-byd-dark dark:text-white text-sm">Bpk. Hendra Wijaya</div>
-              <div data-editable="testi_1_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD M6 Superior — Jakarta</div>
+              <p data-editable="testi_1_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"BYD M6 sangat nyaman buat keluarga besar. Pengisian di rumah pakai Wall Charger bikin biaya bulanan jauh lebih hemat dibanding mobil bensin."</p>
+              <div data-editable="testi_1_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Bpk. Hendra Wijaya</div>
+              <div data-editable="testi_1_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD M6 Superior — Jakarta</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_2_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Akselerasi BYD Seal luar biasa halus dan bertenaga. Proses pembelian dibantu penuh dari test drive ke rumah sampai instalasi charger."</p>
-              <div data-editable="testi_2_a" class="font-bold text-byd-dark dark:text-white text-sm">Ibu Nadia Kusuma</div>
-              <div data-editable="testi_2_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD Seal Performance — Menteng</div>
+              <p data-editable="testi_2_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Akselerasi BYD Seal luar biasa halus dan bertenaga. Proses pembelian dibantu penuh dari test drive ke rumah sampai instalasi charger."</p>
+              <div data-editable="testi_2_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Ibu Nadia Kusuma</div>
+              <div data-editable="testi_2_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD Seal Performance — Menteng</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_3_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Atto 3 pas banget buat harian kerja dan liburan akhir pekan. Kabin senyap, panoramic sunroof luas, dan pelayanan sales sangat responsif."</p>
-              <div data-editable="testi_3_a" class="font-bold text-byd-dark dark:text-white text-sm">Bpk. Dimas Saputra</div>
-              <div data-editable="testi_3_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD Atto 3 — Kebayoran</div>
+              <p data-editable="testi_3_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Atto 3 pas banget buat harian kerja dan liburan akhir pekan. Kabin senyap, panoramic sunroof luas, dan pelayanan sales sangat responsif."</p>
+              <div data-editable="testi_3_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Bpk. Dimas Saputra</div>
+              <div data-editable="testi_3_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD Atto 3 — Kebayoran</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_4_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Denza D9 memberikan kenyamanan kelas VIP yang susah ditandingi. Semua fitur premium bekerja sempurna dan pengiriman tepat waktu."</p>
-              <div data-editable="testi_4_a" class="font-bold text-byd-dark dark:text-white text-sm">Ibu Clara Tan</div>
-              <div data-editable="testi_4_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik Denza D9 — Pondok Indah</div>
+              <p data-editable="testi_4_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Denza D9 memberikan kenyamanan kelas VIP yang susah ditandingi. Semua fitur premium bekerja sempurna dan pengiriman tepat waktu."</p>
+              <div data-editable="testi_4_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Ibu Clara Tan</div>
+              <div data-editable="testi_4_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik Denza D9 — Pondok Indah</div>
             </div>
           
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_1_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"BYD M6 sangat nyaman buat keluarga besar. Pengisian di rumah pakai Wall Charger bikin biaya bulanan jauh lebih hemat dibanding mobil bensin."</p>
-              <div data-editable="testi_1_a" class="font-bold text-byd-dark dark:text-white text-sm">Bpk. Hendra Wijaya</div>
-              <div data-editable="testi_1_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD M6 Superior — Jakarta</div>
+              <p data-editable="testi_1_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"BYD M6 sangat nyaman buat keluarga besar. Pengisian di rumah pakai Wall Charger bikin biaya bulanan jauh lebih hemat dibanding mobil bensin."</p>
+              <div data-editable="testi_1_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Bpk. Hendra Wijaya</div>
+              <div data-editable="testi_1_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD M6 Superior — Jakarta</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_2_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Akselerasi BYD Seal luar biasa halus dan bertenaga. Proses pembelian dibantu penuh dari test drive ke rumah sampai instalasi charger."</p>
-              <div data-editable="testi_2_a" class="font-bold text-byd-dark dark:text-white text-sm">Ibu Nadia Kusuma</div>
-              <div data-editable="testi_2_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD Seal Performance — Menteng</div>
+              <p data-editable="testi_2_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Akselerasi BYD Seal luar biasa halus dan bertenaga. Proses pembelian dibantu penuh dari test drive ke rumah sampai instalasi charger."</p>
+              <div data-editable="testi_2_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Ibu Nadia Kusuma</div>
+              <div data-editable="testi_2_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD Seal Performance — Menteng</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_3_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Atto 3 pas banget buat harian kerja dan liburan akhir pekan. Kabin senyap, panoramic sunroof luas, dan pelayanan sales sangat responsif."</p>
-              <div data-editable="testi_3_a" class="font-bold text-byd-dark dark:text-white text-sm">Bpk. Dimas Saputra</div>
-              <div data-editable="testi_3_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik BYD Atto 3 — Kebayoran</div>
+              <p data-editable="testi_3_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Atto 3 pas banget buat harian kerja dan liburan akhir pekan. Kabin senyap, panoramic sunroof luas, dan pelayanan sales sangat responsif."</p>
+              <div data-editable="testi_3_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Bpk. Dimas Saputra</div>
+              <div data-editable="testi_3_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik BYD Atto 3 — Kebayoran</div>
             </div>
             <div class="testi-card shrink-0 w-[85vw] sm:w-[46vw] lg:w-[31%] bg-byd-surface dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-700">
               <div class="text-amber-400 text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-              <p data-editable="testi_4_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">"Denza D9 memberikan kenyamanan kelas VIP yang susah ditandingi. Semua fitur premium bekerja sempurna dan pengiriman tepat waktu."</p>
-              <div data-editable="testi_4_a" class="font-bold text-byd-dark dark:text-white text-sm">Ibu Clara Tan</div>
-              <div data-editable="testi_4_u" class="text-xs text-slate-500 dark:text-slate-400">Pemilik Denza D9 — Pondok Indah</div>
+              <p data-editable="testi_4_q" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4" contenteditable="false">"Denza D9 memberikan kenyamanan kelas VIP yang susah ditandingi. Semua fitur premium bekerja sempurna dan pengiriman tepat waktu."</p>
+              <div data-editable="testi_4_a" class="font-bold text-byd-dark dark:text-white text-sm" contenteditable="false">Ibu Clara Tan</div>
+              <div data-editable="testi_4_u" class="text-xs text-slate-500 dark:text-slate-400" contenteditable="false">Pemilik Denza D9 — Pondok Indah</div>
             </div>
           </div>
         </div>
@@ -1855,10 +1855,10 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Galeri Delivery</span>
-          <h2 data-editable="deliv_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">Serah Terima Unit Terbaru</h2>
+          <h2 data-editable="deliv_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Serah Terima Unit Terbaru</h2>
         </div>
         <div class="infinite-viewport">
-          <div id="delivery-track" class="infinite-track gap-5" style="transition: none; transform: translateX(0px);">
+          <div id="delivery-track" class="infinite-track gap-5" style="transition: transform 0.6s ease-in-out; transform: translateX(-60px);">
         <div onclick="openLightbox('data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22480%22%20viewBox%3D%220%200%20800%20480%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230B192C%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230066CC%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22480%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22680%22%20cy%3D%22100%22%20r%3D%22160%22%20fill%3D%22%2300C2FF%22%20fill-opacity%3D%220.16%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%2250%25%22%20y%3D%2246%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23FFFFFF%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22900%22%3ESERAH%20TERIMA%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%2250%25%22%20y%3D%2258%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%2393E2FF%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22600%22%3ESerah%20Terima%20BYD%20M6%20Superi%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E', 'Serah Terima BYD M6 Superior — Keluarga Bpk. Hendra (Jakarta)')" class="shrink-0 w-[82vw] sm:w-[45vw] lg:w-[30%] cursor-pointer group rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-sm">
           <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22480%22%20viewBox%3D%220%200%20800%20480%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230B192C%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230066CC%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22480%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22680%22%20cy%3D%22100%22%20r%3D%22160%22%20fill%3D%22%2300C2FF%22%20fill-opacity%3D%220.16%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%2250%25%22%20y%3D%2246%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23FFFFFF%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22900%22%3ESERAH%20TERIMA%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%2250%25%22%20y%3D%2258%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%2393E2FF%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22600%22%3ESerah%20Terima%20BYD%20M6%20Superi%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
           <div class="p-4 text-xs sm:text-sm font-bold text-byd-dark dark:text-white">Serah Terima BYD M6 Superior — Keluarga Bpk. Hendra (Jakarta)</div>
@@ -1897,42 +1897,42 @@
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Pertanyaan Umum</span>
-          <h2 data-editable="faq_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1">FAQ Seputar BYD Indonesia</h2>
+          <h2 data-editable="faq_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">FAQ Seputar BYD Indonesia</h2>
         </div>
         <div class="space-y-3" id="faq-container">
           <div class="faq-item border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
             <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left font-bold text-byd-dark dark:text-white flex items-center justify-between gap-4 hover:bg-byd-surface dark:hover:bg-slate-800 transition">
-              <span data-editable="faq_1_q">Apakah pembelian sudah termasuk Home Wall Charger?</span>
+              <span data-editable="faq_1_q" contenteditable="false">Apakah pembelian sudah termasuk Home Wall Charger?</span>
               <i class="fa-solid fa-chevron-down text-byd-accent transition-transform"></i>
             </button>
-            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-editable="faq_1_a">
+            <div class="faq-answer px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed hidden" data-editable="faq_1_a" contenteditable="false">
               Ya, setiap pembelian unit baru BYD melalui dealer resmi kami sudah termasuk Home Wall Charger 7kW beserta instalasi standar (syarat &amp; ketentuan berlaku sesuai promo bulan berjalan).
             </div>
           </div>
           <div class="faq-item border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
             <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left font-bold text-byd-dark dark:text-white flex items-center justify-between gap-4 hover:bg-byd-surface dark:hover:bg-slate-800 transition">
-              <span data-editable="faq_2_q">Berapa lama garansi Blade Battery BYD?</span>
+              <span data-editable="faq_2_q" contenteditable="false">Berapa lama garansi Blade Battery BYD?</span>
               <i class="fa-solid fa-chevron-down text-byd-accent transition-transform"></i>
             </button>
-            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-editable="faq_2_a">
+            <div class="faq-answer px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed hidden" data-editable="faq_2_a" contenteditable="false">
               BYD Indonesia memberikan garansi resmi Blade Battery selama 8 tahun atau 160.000 km (mana yang tercapai lebih dulu), serta garansi kendaraan 6 tahun / 150.000 km.
             </div>
           </div>
           <div class="faq-item border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
             <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left font-bold text-byd-dark dark:text-white flex items-center justify-between gap-4 hover:bg-byd-surface dark:hover:bg-slate-800 transition">
-              <span data-editable="faq_3_q">Apakah bisa request Test Drive langsung ke rumah?</span>
+              <span data-editable="faq_3_q" contenteditable="false">Apakah bisa request Test Drive langsung ke rumah?</span>
               <i class="fa-solid fa-chevron-down text-byd-accent transition-transform"></i>
             </button>
-            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-editable="faq_3_a">
+            <div class="faq-answer px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed hidden" data-editable="faq_3_a" contenteditable="false">
               Tentu bisa. Anda cukup mengisi formulir booking test drive di website ini atau menghubungi konsultan kami via WhatsApp untuk menentukan jadwal dan lokasi.
             </div>
           </div>
           <div class="faq-item border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden">
             <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left font-bold text-byd-dark dark:text-white flex items-center justify-between gap-4 hover:bg-byd-surface dark:hover:bg-slate-800 transition">
-              <span data-editable="faq_4_q">Apakah mobil listrik BYD bebas ganjil-genap di Jakarta?</span>
+              <span data-editable="faq_4_q" contenteditable="false">Apakah mobil listrik BYD bebas ganjil-genap di Jakarta?</span>
               <i class="fa-solid fa-chevron-down text-byd-accent transition-transform"></i>
             </button>
-            <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-editable="faq_4_a">
+            <div class="faq-answer px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed hidden" data-editable="faq_4_a" contenteditable="false">
               Ya, seluruh lineup kendaraan listrik murni (BEV) BYD menggunakan pelat biru sehingga bebas aturan ganjil-genap di DKI Jakarta dan menikmati pajak tahunan yang sangat ringan.
             </div>
           </div>
@@ -1942,10 +1942,10 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-5 space-y-4">
           <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Kunjungi Showroom</span>
-          <h2 id="loc-dealer-name" data-editable="loc_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white">BYD Jakarta Pusat</h2>
+          <h2 id="loc-dealer-name" data-editable="loc_title" class="text-2xl sm:text-4xl font-black text-byd-dark dark:text-white" contenteditable="false">BYD Jakarta Pusat</h2>
           <div class="space-y-3 text-sm text-slate-700 dark:text-slate-300 pt-2">
-            <div class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-byd-accent mt-1"></i><span id="loc-address" data-editable="loc_address">Jl. Jenderal Sudirman Kav. 21, Jakarta Pusat, DKI Jakarta</span></div>
-            <div class="flex items-start gap-3"><i class="fa-solid fa-clock text-byd-accent mt-1"></i><span id="loc-hours" data-editable="loc_hours">Senin - Minggu: 08.30 - 20.00 WIB</span></div>
+            <div class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-byd-accent mt-1"></i><span id="loc-address" data-editable="loc_address" contenteditable="false">Jl. Jenderal Sudirman Kav. 21, Jakarta Pusat, DKI Jakarta</span></div>
+            <div class="flex items-start gap-3"><i class="fa-solid fa-clock text-byd-accent mt-1"></i><span id="loc-hours" data-editable="loc_hours" contenteditable="false">Senin - Minggu: 08.30 - 20.00 WIB</span></div>
             <div class="flex items-start gap-3"><i class="fa-solid fa-user-tie text-byd-accent mt-1"></i><span>Konsultan Resmi: <strong id="loc-sales">Theo</strong></span></div>
           </div>
         </div>
@@ -1955,10 +1955,10 @@
               <i class="fa-solid fa-map-location-dot"></i>
             </div>
             <div class="space-y-2 max-w-md">
-              <h3 data-editable="loc_map_title" class="text-xl sm:text-2xl font-black text-byd-dark dark:text-white">
+              <h3 data-editable="loc_map_title" class="text-xl sm:text-2xl font-black text-byd-dark dark:text-white" contenteditable="false">
                 Peta Lokasi Showroom Resmi Toyota
               </h3>
-              <p data-editable="loc_map_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-editable="loc_map_desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" contenteditable="false">
                 Klik tombol di bawah untuk meminta titik share lokasi Google Maps resmi showroom kami via WhatsApp.
               </p>
             </div>
@@ -1973,8 +1973,8 @@
         <div class="bg-byd-surface dark:bg-slate-900 p-6 sm:p-10 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-lg">
           <div class="text-center mb-8">
             <span class="text-xs font-bold uppercase tracking-widest text-byd-accent">Booking Online</span>
-            <h2 data-editable="form_title" class="text-2xl sm:text-3xl font-black text-byd-dark dark:text-white mt-1">Jadwalkan Test Drive / Konsultasi</h2>
-            <p data-editable="form_sub" class="text-sm text-slate-600 dark:text-slate-300 mt-1">Isi data di bawah, tim resmi kami akan segera menghubungi Anda via WhatsApp.</p>
+            <h2 data-editable="form_title" class="text-2xl sm:text-3xl font-black text-byd-dark dark:text-white mt-1" contenteditable="false">Jadwalkan Test Drive / Konsultasi</h2>
+            <p data-editable="form_sub" class="text-sm text-slate-600 dark:text-slate-300 mt-1" contenteditable="false">Isi data di bawah, tim resmi kami akan segera menghubungi Anda via WhatsApp.</p>
           </div>
           <form onsubmit="submitTestDriveForm(event)" class="space-y-4">
             <div class="grid sm:grid-cols-2 gap-4">
@@ -2250,8 +2250,8 @@
             <button type="button" onclick="moveSection(0, -1)" disabled="" class="w-7 h-7 rounded-lg border border-slate-200 dark:border-slate-700 text-[10px] hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-30" title="Naik">▲</button>
             <button type="button" onclick="moveSection(0, 1)" class="w-7 h-7 rounded-lg border border-slate-200 dark:border-slate-700 text-[10px] hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-30" title="Turun">▼</button>
             <label class="inline-flex items-center gap-1.5 ml-1 cursor-pointer select-none">
-              <input type="checkbox" checked="" onchange="toggleSectionEnabled(0, this.checked)" class="w-4 h-4 accent-byd-primary rounded">
-              <span class="text-[10px] font-bold w-7 text-emerald-600 dark:text-emerald-400">ON</span>
+              <input type="checkbox" onchange="toggleSectionEnabled(0, this.checked)" class="w-4 h-4 accent-byd-primary rounded">
+              <span class="text-[10px] font-bold w-7 text-slate-400">OFF</span>
             </label>
           </div>
         </div>
